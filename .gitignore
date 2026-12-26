@@ -1,0 +1,7 @@
+# Your own mod list and mods
+mods.xml
+mods.xml.tmp
+/Mods/
+
+# Built program (attach it to a release instead)
+*.exe
